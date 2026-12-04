@@ -1,0 +1,28 @@
+SCR_GameModeEditor : "{DA3986AF1B5032B8}Prefabs/MP/Modes/Editor/GameMode_Editor_Full.et" {
+ ID "56B2B479C6B96951"
+ components {
+  INF_PrefabManagerComponent "{6AA19CB200000400}" {
+   m_aLightVehicles {
+    "{1160703EE72C1945}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM_MEI.et" "{F1707238BCDB5BFF}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_DShKM_FIA.et" "{A47A0F6238249034}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_SPG9_FIA.et" "{EAE67B00C6B197E2}Vehicles/HighLux/KILUXnew7725_Armed_WZNP.et" "{47F415627EED66EB}Vehicles/HighLux/KILUXnew7725_Armed_SPG9_WZNP.et" "{500CB7E90BF06BB0}Weapons/ZPU-1/KILUXnew7725_Armed_ZPU1_WZNP.et" "{479AB5B7FA667925}Vehicles/Bus/ZagorusBB.et" "{D44DEE1930F41218}Vehicles/LR/LROffender_WZNP_HMG.et" "{F9E9C19E3DC1C0A7}Vehicles/LR/LROffender_WZNP_SPG9.et" "{C4C02EEDE6582F39}Weapons/ZPU-1/LROffender_WZNP_ZPU.et" "{FA4BEE6BC997C57B}Vehicles/BTR40/BTR40WZNParmednew.et" "{D873FE12B2AEFDAF}Vehicles/AZPS60Ural/Ural4320_WZNP_AZPS60.et" "{12DC0F5BC2A26F5F}Weapons/ZPU-1/Ural4320_ZPU1.et"
+   }
+   m_aLightCrew {
+    "{10726CE495066285}Prefabs/Characters/Factions/IND/MEI/Character_MEI_Randomized.et"
+   }
+   m_aHeavyCrew {
+    "{8B556AC161BE7405}Prefabs/Characters/Factions/IND/MEI/Character_MEI_Crew.et" "{1451CFEED16DB58C}Prefabs/Characters/Factions/IND/MEI/Character_MEI_CC.et"
+   }
+   m_aPassengers {
+    "{10726CE495066285}Prefabs/Characters/Factions/IND/MEI/Character_MEI_Randomized.et"
+   }
+   m_aDefenderGroups {
+    "{C289D03E4F13A740}Prefabs/Groups/MEI/Group_MEI_RifleSquad.et" "{4AAF649CEA888EC6}Prefabs/Groups/MEI/Group_MEI_Team_AT.et" "{E4160FF3ED018519}Prefabs/Groups/MEI/Group_MEI_Team_LAT.et" "{015F1AAC16472DD2}Prefabs/Groups/MEI/Group_MEI_MachineGunTeam.et" "{DFC9AD6C43E608A7}Prefabs/Groups/MEI/Group_MEI_LightFireTeam.et" "{BDBE43FE17B323D7}Prefabs/Groups/MEI/Group_MEI_FireTeam.et" "{094294F8A8B4357E}Prefabs/Groups/MEI/Group_MEI_AmmoTeam.et" "{081D451BF3C817D0}Prefabs/Groups/MEI/Group_MEI_Team_GL.et" "{04ED87FFCC68373D}Prefabs/Groups/MEI/Group_MEI_SapperTeam.et"
+   }
+   m_aCounterAttackSquads {
+    "{2F91C1FC6ADAB3D9}Prefabs/Groups/MEI/Group_MEI_Team_Suppress.et" "{D4E0EF34D4BC6BDB}Prefabs/Groups/MEI/Group_MEI_ReconTeam.et" "{C289D03E4F13A740}Prefabs/Groups/MEI/Group_MEI_RifleSquad.et"
+   }
+   m_aFieldThreatGroups {
+    "{C289D03E4F13A740}Prefabs/Groups/MEI/Group_MEI_RifleSquad.et" "{4AAF649CEA888EC6}Prefabs/Groups/MEI/Group_MEI_Team_AT.et" "{702A22210F060E93}Prefabs/Groups/MEI/Group_MEI_SniperTeam.et"
+   }
+  }
+ }
+}

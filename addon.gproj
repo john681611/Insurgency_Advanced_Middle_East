@@ -1,0 +1,24 @@
+GameProject {
+ ID "InsurgencyAdvancedMiddleEast"
+ GUID "E8DDAA311AE00C6A"
+ TITLE "Insurgency Advanced Middle East"
+ Dependencies {
+  "F55AB69D0BB72069" "6A3A9BE6FEB34F4F" "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+  }
+ }
+}
